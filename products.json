@@ -1,0 +1,101 @@
+[
+  {
+    "id": "mascara-femme-fatale-01",
+    "name": "FEMME FATALE False Lash Effect Mascara (тон 01)",
+    "category": "Тушь для ресниц",
+    "price": 1,
+    "currency": "сом",
+    "description": "Объёмная тушь с эффектом накладных ресниц, оттенок 01. Придаёт плотность и выразительность.",
+    "image": ""
+  },
+  {
+    "id": "mascara-variete-waterproof",
+    "name": "VARIETE Lashes Show Waterproof Mascara",
+    "category": "Тушь для ресниц",
+    "price": 1,
+    "currency": "сом",
+    "description": "Влагостойкая тушь для объёма и разделения ресниц, устойчива к влаге и осыпанию.",
+    "image": ""
+  },
+  {
+    "id": "mascara-wei-ni-xiao-xiong",
+    "name": "Wei Ni Xiao Xiong Mascara",
+    "category": "Тушь для ресниц",
+    "price": 1,
+    "currency": "сом",
+    "description": "Тушь для ресниц в тёмно-синем футляре с золотистым узором для повседневного макияжа.",
+    "image": ""
+  },
+  {
+    "id": "mascara-femme-fatale-brush",
+    "name": "FEMME FATALE False Lash Effect Mascara (ворсовая)",
+    "category": "Тушь для ресниц",
+    "price": 1,
+    "currency": "сом",
+    "description": "Тушь с ворсовой кисточкой из линейки False Lash Effect для объёма и прокрашивания по всей длине.",
+    "image": ""
+  },
+  {
+    "id": "mascara-xxl-black-red",
+    "name": "Тушь для ресниц XXL (уточнить бренд)",
+    "category": "Тушь для ресниц",
+    "price": 1,
+    "currency": "сом",
+    "description": "Тушь в чёрно-красном корпусе с акцентом на объём; перед публикацией сверьте бренд на упаковке.",
+    "image": ""
+  },
+  {
+    "id": "mascara-bielita-amore-4d",
+    "name": "Белита (Bielita) Amore 4D",
+    "category": "Тушь для ресниц",
+    "price": 1,
+    "currency": "сом",
+    "description": "Тушь для ресниц Amore 4D для объёма, удлинения и аккуратного разделения.",
+    "image": ""
+  },
+  {
+    "id": "mascara-pinkflash-oilproof",
+    "name": "PINKFLASH Oilproof Curl Mascara",
+    "category": "Тушь для ресниц",
+    "price": 1,
+    "currency": "сом",
+    "description": "Стойкая подкручивающая тушь для ресниц с защитой от размазывания.",
+    "image": ""
+  },
+  {
+    "id": "mascara-golden-rose-3d",
+    "name": "Golden Rose 3D Fantastic Lash Mascara",
+    "category": "Тушь для ресниц",
+    "price": 1,
+    "currency": "сом",
+    "description": "Тушь 3D Fantastic Lash для объёма, подкручивания и визуального удлинения ресниц.",
+    "image": ""
+  },
+  {
+    "id": "mascara-maybelline-ny",
+    "name": "Maybelline New York Mascara",
+    "category": "Тушь для ресниц",
+    "price": 1,
+    "currency": "сом",
+    "description": "Тушь для ресниц Maybelline New York в серо-бежевом корпусе; точная линейка закрыта стикером.",
+    "image": ""
+  },
+  {
+    "id": "mascara-bcolour-blue-tube",
+    "name": "b.colour professional Mascara (синий футляр)",
+    "category": "Тушь для ресниц",
+    "price": 1,
+    "currency": "сом",
+    "description": "Тушь для ресниц в синем цилиндрическом футляре для объёма и длины.",
+    "image": ""
+  },
+  {
+    "id": "mascara-bcolour-capsule-5xl",
+    "name": "b.colour professional Capsule Lash Mascara 5XL",
+    "category": "Тушь для ресниц",
+    "price": 1,
+    "currency": "сом",
+    "description": "Капсульная тушь 5XL Ultima Long & Volume для выразительной длины и объёма.",
+    "image": ""
+  }
+]
